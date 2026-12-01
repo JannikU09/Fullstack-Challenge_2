@@ -10,4 +10,9 @@ allowBuilds:
   tree-sitter-json: true
   '@prisma/engines': true
   prisma: true
+  pnpm: set this to true or false
+strictDepBuilds: true
 nodeLinker: isolated
+minimumReleaseAge: 10080
+trustPolicy: no-downgrade
+blockExoticSubdeps: true
