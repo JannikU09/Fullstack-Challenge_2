@@ -10,7 +10,7 @@ allowBuilds:
   tree-sitter-json: true
   '@prisma/engines': true
   prisma: true
-  pnpm: set this to true or false
+  pnpm: true
 strictDepBuilds: true
 nodeLinker: isolated
 minimumReleaseAge: 10080
